@@ -22,3 +22,6 @@ coverage/
 
 # Lockfiles are useful; keep them
 !frontend/pnpm-lock.yaml
+
+# Local Maven repository (Jenkins/CI)
+.mvn-repo/
